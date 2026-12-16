@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Zortex",
+    "description": "認可済みアプリを横断して個人 Zortex Vault を検索し、検証済みのクロスアプリ操作を実行します。",
+    "detail": "docs/DETAIL.md"
+  }
+}

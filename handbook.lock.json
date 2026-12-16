@@ -1,0 +1,19 @@
+{
+  "repository": "ZortexHQ/handbook",
+  "revision": "ba3eec4a5360786f2f9d93b627a993c29c4a0077",
+  "files": {
+    "zortex/SKILL.md": "d98657917a20e14fe3e597795f02ecbaa9544c431f8659281106222fb630d70e",
+    "codemode-investigations/SKILL.md": "47a61394b70eecdbaaa493fda9b539d03c8adda867afe716630b3304440b4135",
+    "compare-options/SKILL.md": "eaca7de9074b22aa644c992e99f7679e6aee84edce077a502674f20df3ee7c52",
+    "connect-and-vault/SKILL.md": "719b9e15c4d52468055dec47aa9aa5e968dafa7037adf8685f17662799a5c0b4",
+    "context-packs/SKILL.md": "a3cb28829ebc3ca333323faa3dd26d55465272c21760949e257c17d8b017f001",
+    "decision-intelligence/SKILL.md": "b80be3a10202810765ee03182e083585efa2fc9de09e7e6bb7a69cf1dd955e72",
+    "decision-intelligence/references/scenarios.md": "d63936814e3105bdcb07b828bba8e5d32345ed9867d237ac3f6e9c53dc5f324b",
+    "decision-intelligence/references/source.md": "2bd083c87fd7261f15386790c96bcc70c7ec90ae9e83f17da7852f5bffea59b5",
+    "frame-decision/SKILL.md": "9ed0705186e4469a715fffb50ba4d04ed64f26e9b6b6df221294cd1a9b0fa3ba",
+    "gather-decision-evidence/SKILL.md": "7fe21ede3b36f2235fe722df5d0ce597b4230d387d02a97492fa7cccd0a22c37",
+    "map-outcomes/SKILL.md": "24f297d397ceae53665aaa95e0d18d53dae813ccfacf4b8d3bbaec1cbb16d696",
+    "monitor-decision/SKILL.md": "29c17039622ad1caab047fb866dca1440dc30d4dc3c0e1c293df29b1f19eef66",
+    "review-decision/SKILL.md": "1929a5f99312093928d03bf262d9c8ca73a7bd467dc474d4e5b62d19ed4856c4"
+  }
+}

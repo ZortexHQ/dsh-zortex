@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Verify locked skills and run tests
+        run: npm run verify
+      - name: Validate format-1 index.json when present
+        run: |
+          if [ -f index.json ]; then
+            npm run verify:index
+          fi
+      - name: Verify zero-build pack contents
+        run: npm pack --dry-run
+      - name: Static capability audit (zero red lines)
+        run: |
+          npx --yes dsh-trust-check --dir . --json > /tmp/trust-check.json
+          node -e "
+            const r = JSON.parse(require('fs').readFileSync('/tmp/trust-check.json', 'utf8'));
+            const red = (r.plugins || []).flatMap(p => p.redLines || []);
+            console.log('dsh-trust-check plugins:', (r.plugins || []).length, 'redLines:', red.length);
+            if (red.length > 0) {
+              console.error(JSON.stringify(red, null, 2));
+              process.exit(1);
+            }
+          "

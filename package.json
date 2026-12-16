@@ -1,0 +1,67 @@
+{
+  "name": "dsh-zortex",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Connect authorized apps, search your Zortex personal vault, and run verified cross-app actions in DeepSeek Harness via OAuth 2.1 or local Zortex Desktop.",
+  "license": "MIT",
+  "author": {
+    "name": "ZortexHQ",
+    "url": "https://zortex.me"
+  },
+  "homepage": "https://zortex.me",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZortexHQ/dsh-zortex.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ZortexHQ/dsh-zortex/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "zortex",
+    "mcp",
+    "vault",
+    "connectors"
+  ],
+  "icon": "./icon.svg",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "skills",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "docs/DETAIL.zh.md",
+    "assets/icon.png",
+    "icon.svg",
+    "cordis.patch.yml",
+    "handbook.lock.json",
+    "PRIVACY.md",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.1 <1.0.0",
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "verify:skills": "node scripts/verify-skills.mjs",
+    "verify:index": "node scripts/build-index.mjs --check",
+    "verify": "npm run verify:skills && npm test"
+  }
+}
