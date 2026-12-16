@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Zortex Official Plugins",
+    "zh": "Zortex 官方插件市场"
+  },
+  "description": {
+    "en": "Official DeepSeek Harness plugins from ZortexHQ.",
+    "zh": "ZortexHQ 官方 DeepSeek Harness 插件订阅源。"
+  },
+  "metadata": {
+    "categories": {
+      "memory": {
+        "title": {
+          "en": "Memory & Context",
+          "zh": "记忆与上下文"
+        }
+      }
+    },
+    "labels": {
+      "official": {
+        "title": {
+          "en": "Official",
+          "zh": "官方"
+        }
+      },
+      "mcp": {
+        "title": {
+          "en": "MCP",
+          "zh": "MCP"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-zortex",
+      "title": {
+        "en": "Zortex",
+        "zh": "Zortex"
+      },
+      "description": {
+        "en": "Connect authorized apps, search your personal Zortex vault, and run verified cross-app actions via OAuth 2.1 or local Zortex Desktop.",
+        "zh": "通过 OAuth 2.1 或本地 Zortex Desktop 连接已授权应用、检索个人 Vault，并执行可验证的跨应用操作。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cmVjdCB4PSIyIiB5PSIyIiB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHJ4PSI5IiBmaWxsPSIjNEY0NkU1Ii8+CiAgPHBhdGggZD0iTTExIDExLjVoMTRsLTEwIDEzaDEwIiBmaWxsPSJub25lIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iMjUiIGN5PSIxMS41IiByPSIyIiBmaWxsPSIjQTVCNEZDIi8+CiAgPGNpcmNsZSBjeD0iMTEiIGN5PSIyNC41IiByPSIyIiBmaWxsPSIjQTVCNEZDIi8+Cjwvc3ZnPgo=",
+      "author": "ZortexHQ",
+      "homepage": "https://zortex.me",
+      "repository": {
+        "url": "https://github.com/ZortexHQ/dsh-zortex"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "deepseek-harness",
+          "zortex",
+          "mcp",
+          "vault",
+          "connectors"
+        ],
+        "labels": [
+          "official",
+          "mcp"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797388818,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ZortexHQ/dsh-zortex.git",
+            "commit": "6b81d42401026fcf5603548a66ba7694ce3b7cf1"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.1 <1.0.0"
+          }
+        }
+      ]
+    }
+  ]
+}
